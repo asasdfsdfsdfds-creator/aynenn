@@ -1,0 +1,108 @@
+[08-Nov-2025 22:17:47 UTC] Arka plan AI Kategorizasyon Hatası (ID: 187): SQLSTATE[42S22]: Column not found: 1054 Unknown column 'is_mature' in 'SET'
+[11-Nov-2025 11:48:24 UTC] Arka plan AI Kategorizasyon Hatası (ID: 205): SQLSTATE[42S22]: Column not found: 1054 Unknown column 'is_mature' in 'SET'
+[11-Nov-2025 11:49:31 UTC] Arka plan AI Kategorizasyon Hatası (ID: 206): SQLSTATE[42S22]: Column not found: 1054 Unknown column 'is_mature' in 'SET'
+[11-Nov-2025 11:50:34 UTC] Arka plan AI Kategorizasyon Hatası (ID: 207): SQLSTATE[42S22]: Column not found: 1054 Unknown column 'is_mature' in 'SET'
+[11-Nov-2025 11:52:30 UTC] Arka plan AI Kategorizasyon Hatası (ID: 208): SQLSTATE[42S22]: Column not found: 1054 Unknown column 'is_mature' in 'SET'
+[11-Nov-2025 11:53:43 UTC] Arka plan AI Kategorizasyon Hatası (ID: 209): SQLSTATE[42S22]: Column not found: 1054 Unknown column 'is_mature' in 'SET'
+[11-Nov-2025 11:55:25 UTC] Arka plan AI Kategorizasyon Hatası (ID: 210): SQLSTATE[42S22]: Column not found: 1054 Unknown column 'is_mature' in 'SET'
+[11-Nov-2025 11:56:24 UTC] Arka plan AI Kategorizasyon Hatası (ID: 211): SQLSTATE[42S22]: Column not found: 1054 Unknown column 'is_mature' in 'SET'
+[11-Nov-2025 11:57:27 UTC] Arka plan AI Kategorizasyon Hatası (ID: 212): SQLSTATE[42S22]: Column not found: 1054 Unknown column 'is_mature' in 'SET'
+[11-Nov-2025 19:24:03 UTC] notify_user error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'ref_type' in 'INSERT INTO'
+[12-Nov-2025 15:54:49 UTC] Failed to update last_seen for user 8: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'last_seen' in 'SET'
+[12-Nov-2025 15:54:56 UTC] Failed to update last_seen for user 8: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'last_seen' in 'SET'
+[12-Nov-2025 15:55:10 UTC] Failed to update last_seen for user 8: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'last_seen' in 'SET'
+[12-Nov-2025 15:55:13 UTC] Failed to update last_seen for user 8: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'last_seen' in 'SET'
+[12-Nov-2025 15:55:16 UTC] Failed to update last_seen for user 8: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'last_seen' in 'SET'
+[12-Nov-2025 15:55:18 UTC] Failed to update last_seen for user 8: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'last_seen' in 'SET'
+[13-Nov-2025 13:09:48 UTC] notify_user error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'ref_type' in 'INSERT INTO'
+[13-Nov-2025 16:03:11 UTC] notify_user error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'ref_type' in 'INSERT INTO'
+[13-Nov-2025 19:57:09 UTC] PHP Warning:  require(../db.php): Failed to open stream: No such file or directory in /home/ayn214com/public_html/api/get_user_gifts.php on line 6
+[13-Nov-2025 19:57:09 UTC] PHP Warning:  require(../db.php): Failed to open stream: No such file or directory in /home/ayn214com/public_html/api/get_user_gifts.php on line 6
+[13-Nov-2025 19:57:09 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../db.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/ayn214com/public_html/api/get_user_gifts.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/ayn214com/public_html/api/get_user_gifts.php on line 6
+[13-Nov-2025 20:00:44 UTC] PHP Warning:  require(../db.php): Failed to open stream: No such file or directory in /home/ayn214com/public_html/api/get_user_gifts.php on line 6
+[13-Nov-2025 20:00:44 UTC] PHP Warning:  require(../db.php): Failed to open stream: No such file or directory in /home/ayn214com/public_html/api/get_user_gifts.php on line 6
+[13-Nov-2025 20:00:44 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../db.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/ayn214com/public_html/api/get_user_gifts.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/ayn214com/public_html/api/get_user_gifts.php on line 6
+[13-Nov-2025 20:06:49 UTC] PHP Warning:  require(../db.php): Failed to open stream: No such file or directory in /home/ayn214com/public_html/api/get_user_gifts.php on line 6
+[13-Nov-2025 20:06:49 UTC] PHP Warning:  require(../db.php): Failed to open stream: No such file or directory in /home/ayn214com/public_html/api/get_user_gifts.php on line 6
+[13-Nov-2025 20:06:49 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../db.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/ayn214com/public_html/api/get_user_gifts.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/ayn214com/public_html/api/get_user_gifts.php on line 6
+[13-Nov-2025 20:06:51 UTC] PHP Warning:  require(../db.php): Failed to open stream: No such file or directory in /home/ayn214com/public_html/api/get_user_gifts.php on line 6
+[13-Nov-2025 20:06:51 UTC] PHP Warning:  require(../db.php): Failed to open stream: No such file or directory in /home/ayn214com/public_html/api/get_user_gifts.php on line 6
+[13-Nov-2025 20:06:51 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../db.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/ayn214com/public_html/api/get_user_gifts.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/ayn214com/public_html/api/get_user_gifts.php on line 6
+[13-Nov-2025 20:06:51 UTC] PHP Warning:  require(../db.php): Failed to open stream: No such file or directory in /home/ayn214com/public_html/api/get_user_gifts.php on line 6
+[13-Nov-2025 20:06:51 UTC] PHP Warning:  require(../db.php): Failed to open stream: No such file or directory in /home/ayn214com/public_html/api/get_user_gifts.php on line 6
+[13-Nov-2025 20:06:51 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../db.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/ayn214com/public_html/api/get_user_gifts.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/ayn214com/public_html/api/get_user_gifts.php on line 6
+[13-Nov-2025 20:13:34 UTC] PHP Warning:  require(../db.php): Failed to open stream: No such file or directory in /home/ayn214com/public_html/api/get_user_gifts.php on line 6
+[13-Nov-2025 20:13:34 UTC] PHP Warning:  require(../db.php): Failed to open stream: No such file or directory in /home/ayn214com/public_html/api/get_user_gifts.php on line 6
+[13-Nov-2025 20:13:34 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../db.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/ayn214com/public_html/api/get_user_gifts.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/ayn214com/public_html/api/get_user_gifts.php on line 6
+[13-Nov-2025 20:13:59 UTC] PHP Warning:  require(../db.php): Failed to open stream: No such file or directory in /home/ayn214com/public_html/api/buy_item.php on line 11
+[13-Nov-2025 20:13:59 UTC] PHP Warning:  require(../db.php): Failed to open stream: No such file or directory in /home/ayn214com/public_html/api/buy_item.php on line 11
+[13-Nov-2025 20:13:59 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../db.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/ayn214com/public_html/api/buy_item.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/ayn214com/public_html/api/buy_item.php on line 11
+[13-Nov-2025 20:14:12 UTC] PHP Warning:  require(../db.php): Failed to open stream: No such file or directory in /home/ayn214com/public_html/api/buy_item.php on line 11
+[13-Nov-2025 20:14:12 UTC] PHP Warning:  require(../db.php): Failed to open stream: No such file or directory in /home/ayn214com/public_html/api/buy_item.php on line 11
+[13-Nov-2025 20:14:12 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../db.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/ayn214com/public_html/api/buy_item.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/ayn214com/public_html/api/buy_item.php on line 11
+[13-Nov-2025 20:14:14 UTC] PHP Warning:  require(../db.php): Failed to open stream: No such file or directory in /home/ayn214com/public_html/api/buy_item.php on line 11
+[13-Nov-2025 20:14:14 UTC] PHP Warning:  require(../db.php): Failed to open stream: No such file or directory in /home/ayn214com/public_html/api/buy_item.php on line 11
+[13-Nov-2025 20:14:14 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../db.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/ayn214com/public_html/api/buy_item.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/ayn214com/public_html/api/buy_item.php on line 11
+[13-Nov-2025 20:14:16 UTC] PHP Warning:  require(../db.php): Failed to open stream: No such file or directory in /home/ayn214com/public_html/api/buy_item.php on line 11
+[13-Nov-2025 20:14:16 UTC] PHP Warning:  require(../db.php): Failed to open stream: No such file or directory in /home/ayn214com/public_html/api/buy_item.php on line 11
+[13-Nov-2025 20:14:16 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../db.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/ayn214com/public_html/api/buy_item.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/ayn214com/public_html/api/buy_item.php on line 11
+[13-Nov-2025 20:18:07 UTC] PHP Warning:  require(../db.php): Failed to open stream: No such file or directory in /home/ayn214com/public_html/api/buy_item.php on line 11
+[13-Nov-2025 20:18:07 UTC] PHP Warning:  require(../db.php): Failed to open stream: No such file or directory in /home/ayn214com/public_html/api/buy_item.php on line 11
+[13-Nov-2025 20:18:07 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../db.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/ayn214com/public_html/api/buy_item.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/ayn214com/public_html/api/buy_item.php on line 11
+[13-Nov-2025 20:18:11 UTC] PHP Warning:  require(../db.php): Failed to open stream: No such file or directory in /home/ayn214com/public_html/api/buy_item.php on line 11
+[13-Nov-2025 20:18:11 UTC] PHP Warning:  require(../db.php): Failed to open stream: No such file or directory in /home/ayn214com/public_html/api/buy_item.php on line 11
+[13-Nov-2025 20:18:11 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../db.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/ayn214com/public_html/api/buy_item.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/ayn214com/public_html/api/buy_item.php on line 11
+[13-Nov-2025 20:18:11 UTC] PHP Warning:  require(../db.php): Failed to open stream: No such file or directory in /home/ayn214com/public_html/api/buy_item.php on line 11
+[13-Nov-2025 20:18:11 UTC] PHP Warning:  require(../db.php): Failed to open stream: No such file or directory in /home/ayn214com/public_html/api/buy_item.php on line 11
+[13-Nov-2025 20:18:11 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../db.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/ayn214com/public_html/api/buy_item.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/ayn214com/public_html/api/buy_item.php on line 11
+[13-Nov-2025 20:18:12 UTC] PHP Warning:  require(../db.php): Failed to open stream: No such file or directory in /home/ayn214com/public_html/api/buy_item.php on line 11
+[13-Nov-2025 20:18:12 UTC] PHP Warning:  require(../db.php): Failed to open stream: No such file or directory in /home/ayn214com/public_html/api/buy_item.php on line 11
+[13-Nov-2025 20:18:12 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../db.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/ayn214com/public_html/api/buy_item.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/ayn214com/public_html/api/buy_item.php on line 11
+[13-Nov-2025 20:18:47 UTC] PHP Warning:  require(../db.php): Failed to open stream: No such file or directory in /home/ayn214com/public_html/api/get_user_gifts.php on line 6
+[13-Nov-2025 20:18:47 UTC] PHP Warning:  require(../db.php): Failed to open stream: No such file or directory in /home/ayn214com/public_html/api/get_user_gifts.php on line 6
+[13-Nov-2025 20:18:47 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../db.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/ayn214com/public_html/api/get_user_gifts.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/ayn214com/public_html/api/get_user_gifts.php on line 6

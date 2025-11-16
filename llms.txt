@@ -1,0 +1,34 @@
+==========================================================
+
+LLMS.txt (Yapay Zeka Modelleri için Kural Dosyası)
+
+Bu dosya, AI modellerinin (LLM) sitenizdeki içerikleri
+
+eğitim amacıyla kullanmasını engellemek içindir.
+
+Sitenizdeki 'anonim' ve 'hassas' itirafları korur.
+
+==========================================================
+
+Tüm yapay zeka modellerinin sitenizi eğitim için kullanmasını engelle
+
+User-agent: *
+Disallow: /
+
+Bilinen spesifik AI botlarını da ayrıca engelle (Garantilemek için)
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: GPTBot
+Disallow: /
+
+User-agent: OAJBot
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+Bu kuralların nedenlerini açıklayan dosyayı belirt
+
+TREATMENT: /TREATMENT.txt

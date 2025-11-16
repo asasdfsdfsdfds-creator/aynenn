@@ -1,0 +1,18 @@
+User-agent: *
+Allow: /
+Allow: /view_confession.php
+
+# Dizinleri ve gereksiz sayfaları engelle
+Disallow: /api/
+Disallow: /includes/
+Disallow: /templates/
+Disallow: /admin/
+
+# Oturum/Kullanıcıya özel sayfaları engelle
+Disallow: /login.php
+Disallow: /register.php
+Disallow: /profile.php
+Disallow: /reports.php
+
+# Site haritasının konumu (KRİTİK HATA DÜZELTİLDİ)
+Sitemap:https://www.aynenn.com/sitemap.php

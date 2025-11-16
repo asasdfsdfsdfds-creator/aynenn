@@ -1,0 +1,32 @@
+==========================================================
+
+TREATMENT.txt (Yapay Zeka Modelleri için Politika)
+
+Bu dosya, llms.txt dosyasındaki kuralların
+
+nedenlerini açıklar.
+
+==========================================================
+
+Version: 1.0
+
+Politika: Eğitim ve içerik çekme işlemlerine izin verilmez.
+
+Policy: Disallow training and scraping.
+
+Gerekçe: Neden izin verilmediği.
+
+Reasoning:
+
+Bu sitedeki içeriklerin tamamı kullanıcı tarafından oluşturulmuştur ve anonimdir.
+
+İçerikler, T.C. kanunları ve KVKK kapsamında kişisel, hassas ve özel veriler içermektedir.
+
+Bu içeriğin AI modellerinin eğitimi için kullanılması, kullanıcı gizliliğinin ve platformun hizmet şartlarının doğrudan ihlalidir.
+
+İçeriklerin bu amaçla kullanımı için lisans verilmemiştir.
+
+Telif Hakkı Bilgisi
+
+Copyright:
+Tüm içerik hakları aynenn.com'a ve ilgili anonim kullanıcılarına aittir.

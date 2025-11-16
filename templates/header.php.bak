@@ -1,0 +1,175 @@
+<?php
+// templates/header.php - Sitenin üst kısmını, menüyü ve stil dosyalarını içerir.
+// $page_name değişkeni artık init.php'den geliyor.
+// GÜNCELLEME: Login/Register sayfası stilleri eklendi.
+?>
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- === SEO ETİKETLERİ BAŞLANGIÇ === -->
+    <title><?php echo htmlspecialchars($page_title ?? $page_title_default); ?></title>
+    <meta name="description" content="<?php echo htmlspecialchars($meta_description ?? $meta_description_default); ?>">
+    <?php if (isset($meta_robots)): ?>
+    <meta name="robots" content="<?php echo htmlspecialchars($meta_robots); ?>">
+    <?php endif; ?>
+    <?php if (isset($canonical_url)): ?>
+    <link rel="canonical" href="<?php echo htmlspecialchars($canonical_url); ?>">
+    <?php endif; ?>
+	
+	<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LPL507KRH4"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-LPL507KRH4');
+</script>
+	
+    <!-- === SEO ETİKETLERİ BİTİŞ === -->
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LPL507KRH4"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-LPL507KRH4');
+</script>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Playfair+Display:wght@800&display=swap" rel="stylesheet">
+    <style>
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: 'Poppins', sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            background-color: #f1f5f9; /* Varsayılan arka plan rengi (slate-100 yerine) */
+        }
+        /* Login/Register için Gradient Arka Plan */
+        body.auth-page {
+            background: linear-gradient(135deg, #e0f2fe 0%, #e0fdf4 100%); /* Açık Mavi -> Açık Yeşil */
+        }
+        body.mobile-nav-padding { padding-bottom: 64px; }
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #e2e8f0; }
+        ::-webkit-scrollbar-thumb { background: #94a3b8; border-radius: 10px; }
+        ::-webkit-scrollbar-thumb:hover { background: #64748b; }
+
+        .discover-card, .flow-card { break-inside: avoid; position: relative; }
+        #animated-gradient-bg { /* Landing page için animasyonlu gradient */
+            position: absolute; inset: 0;
+            background: linear-gradient(45deg, #34d399, #38bdf8, #34d399);
+            background-size: 400% 400%;
+            animation: gradient-flow 15s ease infinite; z-index: 1;
+        }
+        @keyframes gradient-flow { 0% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } 100% { background-position: 0% 50%; } }
+
+        header.scrolled { box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1); }
+        .like-btn.liked svg, .like-btn.liked span { color: #ec4899; fill: #ec4899; }
+        .options-menu {
+            position: absolute; display: none; right: 0; top: 100%; margin-top: 4px;
+            background-color: white; border-radius: 8px;
+            box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1), 0 4px 6px -2px rgba(0,0,0,0.05);
+            z-index: 10; width: 120px; overflow: hidden; border: 1px solid #e5e7eb;
+        }
+        .options-menu.active { display: block; }
+
+        .flow-card:hover, .discover-card:hover {
+            box-shadow: 0 10px 15px -3px rgba(52, 211, 153, 0.2), 0 4px 6px -2px rgba(52, 211, 153, 0.1);
+        }
+
+        .skeleton-card { background-color: #ffffff; padding: 1.5rem; border-radius: 0.75rem; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1), 0 2px 4px -2px rgba(0,0,0,0.05); }
+        .skeleton-card.pinterest-style { break-inside: avoid; }
+        .skeleton-line { background-color: #e5e7eb; border-radius: 0.25rem; animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite; }
+        @keyframes pulse { 50% { opacity: .5; } }
+
+        #toast-container { position: fixed; top: 20px; right: 20px; z-index: 1000; display: flex; flex-direction: column; gap: 10px; }
+        .toast { padding: 16px; border-radius: 8px; color: white; font-weight: 500; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1), 0 2px 4px -2px rgba(0,0,0,0.05); display: flex; align-items: center; gap: 10px; animation: slideInRight 0.5s ease-out, fadeOut 0.5s ease-in 3.5s forwards; }
+        .toast.success { background-color: #34D399; }
+        .toast.error { background-color: #ef4444; }
+        @keyframes slideInRight { from { transform: translateX(100%); opacity: 0; } to { transform: translateX(0); opacity: 1; } }
+        @keyframes fadeOut { from { opacity: 1; } to { opacity: 0; transform: translateY(-20px); } }
+
+        /* Ana içerikteki başlık stili (Opsiyonel: İstersen kaldırabilirsin) */
+        /* main h1 { padding-bottom: 0.5rem; border-bottom: 2px solid #34D399; display: inline-block; } */
+        .new-badge { background-color: #facc15; color: #713f12; font-size: 0.7rem; font-weight: 600; padding: 1px 6px; border-radius: 9999px; line-height: 1; }
+
+        /* --- Login/Register İyileştirmeleri --- */
+        .auth-card { /* Form kartı stili */
+            position: relative; /* Üst çizgi için */
+            overflow: hidden; /* Üst çizginin taşmasını engelle */
+            transition: box-shadow 0.3s ease-in-out; /* Hover efekti için */
+        }
+        .auth-card::before { /* Form kartı üst vurgu çizgisi */
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0;
+            height: 4px; /* Çizgi kalınlığı */
+            background-color: #34D399; /* Ana tema rengi */
+            transform: scaleX(0); /* Başlangıçta gizli */
+            transform-origin: left;
+            transition: transform 0.4s ease-out;
+        }
+        .auth-card:hover::before { /* Hover'da çizgiyi göster */
+             transform: scaleX(1);
+        }
+         .auth-card:hover { /* Hover'da hafif gölge */
+             box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+         }
+
+        .auth-button { /* Butonlar için hover efekti */
+            transition: transform 0.2s ease-out, box-shadow 0.2s ease-out;
+        }
+        .auth-button:hover:not(:disabled) {
+            transform: translateY(-2px); /* Hafif yukarı kalkma */
+            box-shadow: 0 4px 10px rgba(52, 211, 153, 0.4); /* Tema rengi gölge */
+        }
+         .password-toggle-icon { /* Şifre gösterme ikonu stili */
+             cursor: pointer;
+             position: absolute;
+             right: 0;
+             top: 0;
+             bottom: 0;
+             padding-right: 0.75rem; /* pr-3 */
+             display: flex;
+             align-items: center;
+             color: #9ca3af; /* gray-400 */
+             z-index: 11; /* Input'un z-index'inden (10) yüksek olmalı */
+         }
+         .password-toggle-icon:hover {
+             color: #6b7280; /* gray-500 */
+         }
+        /* --- Login/Register İyileştirmeleri Sonu --- */
+
+        /* Landing Page Stilleri (Eski kodlar buradaydı, korunuyor) */
+        #landingPageContent { position: relative; z-index: 2; }
+        .scrolling-column-wrapper { height: 600px; mask-image: linear-gradient(to bottom, transparent, black 20%, black 80%, transparent); -webkit-mask-image: linear-gradient(to bottom, transparent, black 20%, black 80%, transparent); }
+        .scrolling-column { animation: scroll-up 40s linear infinite; }
+        @keyframes scroll-up { 0% { transform: translateY(0); } 100% { transform: translateY(-50%); } }
+        .mock-card { background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.2); }
+        #word-container { position: relative; height: 8rem; margin-bottom: 2rem; font-family: 'Playfair Display', serif; font-weight: 800; font-size: 3rem; }
+        @media (min-width: 768px) { #word-container { font-size: 4.5rem; } }
+        #word-container .word { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; }
+        @media (min-width: 768px) { #word-container .word { justify-content: flex-start; } }
+        #word-container .word { opacity: 0; animation: word-cycle-smooth 9s cubic-bezier(0.45, 0, 0.55, 1) infinite; }
+        #word-container .word:nth-child(1) { animation-delay: 0s; }
+        #word-container .word:nth-child(2) { animation-delay: 3s; }
+        #word-container .word:nth-child(3) { animation-delay: 6s; }
+        @keyframes word-cycle-smooth { 0%   { opacity: 0; transform: translateY(20px); } 8%   { opacity: 1; transform: translateY(0px); } 25%  { opacity: 1; transform: translateY(0px); } 33.3% { opacity: 0; transform: translateY(-20px); } 100% { opacity: 0; } }
+
+    </style>
+</head>
+<!-- Gradient arka plan için body etiketine sınıf ekleme -->
+<body class="text-slate-800 <?php echo ($page_name == 'login.php' || $page_name == 'register.php' || $page_name == 'forgot_password.php' || $page_name == 'reset_password.php') ? 'auth-page' : ''; ?>">
+
+</body>
+</html>
+
